@@ -8,3 +8,4 @@ requests>=2.31
 matplotlib>=3.8
 folium>=0.17
 jupyter
+psutil>=5.9

@@ -1,0 +1,630 @@
+sea,status,next_country_name,departures,ships
+Arctic,Listed at the time,Belgium,3,3
+Arctic,Listed at the time,China,43,32
+Arctic,Listed at the time,Denmark,1,1
+Arctic,Listed at the time,Egypt,5,5
+Arctic,Listed at the time,France,3,3
+Arctic,Listed at the time,Guinea,2,2
+Arctic,Listed at the time,India,10,10
+Arctic,Listed at the time,Indonesia,1,1
+Arctic,Listed at the time,Malaysia,1,1
+Arctic,Listed at the time,SJM,13,5
+Arctic,Listed at the time,Saudi Arabia,4,4
+Arctic,Listed at the time,Senegal,1,1
+Arctic,Listed at the time,Seychelles,1,1
+Arctic,Listed at the time,South Korea,4,4
+Arctic,Listed at the time,Spain,8,3
+Arctic,Listed at the time,Syria,3,3
+Arctic,Listed at the time,Togo,1,1
+Arctic,Listed at the time,Tunisia,15,9
+Arctic,Listed at the time,Turkey,10,9
+Arctic,Listed at the time,Venezuela,1,1
+Arctic,Listed later,Algeria,4,4
+Arctic,Listed later,Belgium,31,10
+Arctic,Listed later,Brazil,3,3
+Arctic,Listed later,Brunei,1,1
+Arctic,Listed later,Cabo Verde,1,1
+Arctic,Listed later,China,57,35
+Arctic,Listed later,Croatia,5,5
+Arctic,Listed later,Cyprus,1,1
+Arctic,Listed later,Egypt,1,1
+Arctic,Listed later,France,13,6
+Arctic,Listed later,Germany,2,2
+Arctic,Listed later,Ghana,2,1
+Arctic,Listed later,Greece,2,2
+Arctic,Listed later,India,53,32
+Arctic,Listed later,Ireland,1,1
+Arctic,Listed later,Israel,1,1
+Arctic,Listed later,Italy,1,1
+Arctic,Listed later,Latvia,1,1
+Arctic,Listed later,Libya,1,1
+Arctic,Listed later,Malaysia,4,4
+Arctic,Listed later,Malta,11,8
+Arctic,Listed later,Mauritius,2,2
+Arctic,Listed later,Morocco,4,4
+Arctic,Listed later,Myanmar,1,1
+Arctic,Listed later,Netherlands,16,13
+Arctic,Listed later,Nigeria,1,1
+Arctic,Listed later,Norway,2,2
+Arctic,Listed later,Oman,2,2
+Arctic,Listed later,Romania,1,1
+Arctic,Listed later,Saudi Arabia,5,4
+Arctic,Listed later,Senegal,1,1
+Arctic,Listed later,Singapore,2,2
+Arctic,Listed later,South Africa,1,1
+Arctic,Listed later,South Korea,4,3
+Arctic,Listed later,Spain,15,4
+Arctic,Listed later,Sudan,1,1
+Arctic,Listed later,Taiwan,1,1
+Arctic,Listed later,Tunisia,2,2
+Arctic,Listed later,Turkey,14,14
+Arctic,Not sanctioned,Algeria,13,13
+Arctic,Not sanctioned,Argentina,3,3
+Arctic,Not sanctioned,Belgium,351,96
+Arctic,Not sanctioned,Brazil,114,106
+Arctic,Not sanctioned,Brunei,2,2
+Arctic,Not sanctioned,Cabo Verde,4,4
+Arctic,Not sanctioned,China,253,112
+Arctic,Not sanctioned,Colombia,5,5
+Arctic,Not sanctioned,Croatia,1,1
+Arctic,Not sanctioned,Cuba,1,1
+Arctic,Not sanctioned,Cyprus,6,6
+Arctic,Not sanctioned,Côte d'Ivoire,2,2
+Arctic,Not sanctioned,Denmark,16,14
+Arctic,Not sanctioned,Djibouti,2,2
+Arctic,Not sanctioned,Dominican Rep.,2,2
+Arctic,Not sanctioned,Egypt,26,21
+Arctic,Not sanctioned,Eq. Guinea,1,1
+Arctic,Not sanctioned,Estonia,2,2
+Arctic,Not sanctioned,Faeroe Is.,1,1
+Arctic,Not sanctioned,Finland,8,8
+Arctic,Not sanctioned,France,341,26
+Arctic,Not sanctioned,GIB,20,17
+Arctic,Not sanctioned,Germany,44,30
+Arctic,Not sanctioned,Ghana,2,2
+Arctic,Not sanctioned,Greece,23,23
+Arctic,Not sanctioned,Guatemala,1,1
+Arctic,Not sanctioned,Guinea,1,1
+Arctic,Not sanctioned,India,89,73
+Arctic,Not sanctioned,Indonesia,3,3
+Arctic,Not sanctioned,Ireland,1,1
+Arctic,Not sanctioned,Israel,27,11
+Arctic,Not sanctioned,Italy,22,21
+Arctic,Not sanctioned,Japan,2,2
+Arctic,Not sanctioned,Latvia,9,9
+Arctic,Not sanctioned,Libya,13,11
+Arctic,Not sanctioned,Lithuania,23,18
+Arctic,Not sanctioned,Malaysia,18,10
+Arctic,Not sanctioned,Malta,127,107
+Arctic,Not sanctioned,Mauritania,2,2
+Arctic,Not sanctioned,Mauritius,3,3
+Arctic,Not sanctioned,Mexico,4,4
+Arctic,Not sanctioned,Morocco,45,38
+Arctic,Not sanctioned,Mozambique,8,8
+Arctic,Not sanctioned,Namibia,2,2
+Arctic,Not sanctioned,Netherlands,410,119
+Arctic,Not sanctioned,Nigeria,2,2
+Arctic,Not sanctioned,Norway,145,64
+Arctic,Not sanctioned,Oman,3,3
+Arctic,Not sanctioned,Panama,18,18
+Arctic,Not sanctioned,Poland,6,5
+Arctic,Not sanctioned,Portugal,19,16
+Arctic,Not sanctioned,Romania,3,3
+Arctic,Not sanctioned,SJM,85,15
+Arctic,Not sanctioned,Saudi Arabia,5,5
+Arctic,Not sanctioned,Senegal,7,7
+Arctic,Not sanctioned,Singapore,68,67
+Arctic,Not sanctioned,South Africa,5,5
+Arctic,Not sanctioned,South Korea,61,40
+Arctic,Not sanctioned,Spain,360,165
+Arctic,Not sanctioned,Sri Lanka,9,8
+Arctic,Not sanctioned,Suriname,1,1
+Arctic,Not sanctioned,Sweden,5,5
+Arctic,Not sanctioned,Taiwan,12,8
+Arctic,Not sanctioned,Tanzania,4,4
+Arctic,Not sanctioned,Tunisia,3,3
+Arctic,Not sanctioned,Turkey,244,162
+Arctic,Not sanctioned,Ukraine,2,2
+Arctic,Not sanctioned,United Arab Emirates,4,4
+Arctic,Not sanctioned,United Kingdom,4,4
+Arctic,Not sanctioned,United States of America,10,10
+Arctic,Not sanctioned,Uruguay,6,6
+Arctic,Not sanctioned,Venezuela,1,1
+Arctic,Not sanctioned,Vietnam,9,9
+Baltic,Listed at the time,Algeria,20,14
+Baltic,Listed at the time,Brazil,32,21
+Baltic,Listed at the time,Cabo Verde,4,3
+Baltic,Listed at the time,Cameroon,1,1
+Baltic,Listed at the time,China,65,55
+Baltic,Listed at the time,Congo,2,2
+Baltic,Listed at the time,Cuba,1,1
+Baltic,Listed at the time,Côte d'Ivoire,1,1
+Baltic,Listed at the time,Denmark,5,5
+Baltic,Listed at the time,Djibouti,1,1
+Baltic,Listed at the time,ESH,3,2
+Baltic,Listed at the time,Egypt,11,11
+Baltic,Listed at the time,Eq. Guinea,1,1
+Baltic,Listed at the time,Estonia,2,2
+Baltic,Listed at the time,Finland,1,1
+Baltic,Listed at the time,France,1,1
+Baltic,Listed at the time,Gambia,1,1
+Baltic,Listed at the time,Germany,8,3
+Baltic,Listed at the time,Guinea,5,4
+Baltic,Listed at the time,India,403,177
+Baltic,Listed at the time,Indonesia,5,5
+Baltic,Listed at the time,Iran,1,1
+Baltic,Listed at the time,Jamaica,1,1
+Baltic,Listed at the time,Libya,1,1
+Baltic,Listed at the time,Malaysia,5,5
+Baltic,Listed at the time,Malta,3,3
+Baltic,Listed at the time,Morocco,10,9
+Baltic,Listed at the time,Myanmar,1,1
+Baltic,Listed at the time,Netherlands,1,1
+Baltic,Listed at the time,Oman,3,3
+Baltic,Listed at the time,Panama,1,1
+Baltic,Listed at the time,Saudi Arabia,15,15
+Baltic,Listed at the time,Senegal,4,3
+Baltic,Listed at the time,Singapore,2,2
+Baltic,Listed at the time,South Korea,8,8
+Baltic,Listed at the time,Sri Lanka,2,2
+Baltic,Listed at the time,Sudan,9,9
+Baltic,Listed at the time,Sweden,1,1
+Baltic,Listed at the time,Syria,5,4
+Baltic,Listed at the time,Togo,3,3
+Baltic,Listed at the time,Tunisia,3,3
+Baltic,Listed at the time,Turkey,42,41
+Baltic,Listed at the time,United Arab Emirates,7,7
+Baltic,Listed at the time,United Kingdom,1,1
+Baltic,Listed at the time,Venezuela,4,3
+Baltic,Listed at the time,Vietnam,1,1
+Baltic,Listed later,Algeria,12,8
+Baltic,Listed later,Bahamas,3,3
+Baltic,Listed later,Belgium,45,24
+Baltic,Listed later,Brazil,130,62
+Baltic,Listed later,Cabo Verde,7,7
+Baltic,Listed later,China,89,72
+Baltic,Listed later,Colombia,1,1
+Baltic,Listed later,Croatia,2,2
+Baltic,Listed later,Cuba,6,6
+Baltic,Listed later,Cyprus,1,1
+Baltic,Listed later,Côte d'Ivoire,1,1
+Baltic,Listed later,Dem. Rep. Congo,1,1
+Baltic,Listed later,Denmark,106,77
+Baltic,Listed later,Djibouti,4,4
+Baltic,Listed later,Egypt,30,28
+Baltic,Listed later,Estonia,74,58
+Baltic,Listed later,Finland,17,6
+Baltic,Listed later,France,21,11
+Baltic,Listed later,GIB,17,16
+Baltic,Listed later,Germany,32,17
+Baltic,Listed later,Ghana,19,12
+Baltic,Listed later,Greece,43,30
+Baltic,Listed later,Guinea,6,2
+Baltic,Listed later,India,922,295
+Baltic,Listed later,Indonesia,4,4
+Baltic,Listed later,Ireland,1,1
+Baltic,Listed later,Israel,1,1
+Baltic,Listed later,Italy,48,39
+Baltic,Listed later,Jamaica,8,3
+Baltic,Listed later,Kuwait,1,1
+Baltic,Listed later,Latvia,29,14
+Baltic,Listed later,Lebanon,1,1
+Baltic,Listed later,Libya,11,10
+Baltic,Listed later,Lithuania,2,2
+Baltic,Listed later,Malaysia,63,55
+Baltic,Listed later,Malta,142,109
+Baltic,Listed later,Mauritania,1,1
+Baltic,Listed later,Mauritius,2,2
+Baltic,Listed later,Morocco,46,37
+Baltic,Listed later,Netherlands,61,38
+Baltic,Listed later,Nigeria,3,3
+Baltic,Listed later,Norway,1,1
+Baltic,Listed later,Oman,13,13
+Baltic,Listed later,Pakistan,3,3
+Baltic,Listed later,Panama,8,7
+Baltic,Listed later,Poland,20,17
+Baltic,Listed later,Romania,1,1
+Baltic,Listed later,Saudi Arabia,70,60
+Baltic,Listed later,Senegal,19,15
+Baltic,Listed later,Singapore,45,41
+Baltic,Listed later,South Africa,1,1
+Baltic,Listed later,Spain,29,26
+Baltic,Listed later,Sri Lanka,2,2
+Baltic,Listed later,Sudan,3,3
+Baltic,Listed later,Sweden,6,6
+Baltic,Listed later,Taiwan,1,1
+Baltic,Listed later,Togo,12,10
+Baltic,Listed later,Tunisia,27,16
+Baltic,Listed later,Turkey,318,181
+Baltic,Listed later,United Arab Emirates,48,45
+Baltic,Listed later,United Kingdom,5,4
+Baltic,Listed later,Venezuela,1,1
+Baltic,Listed later,Vietnam,1,1
+Baltic,Not sanctioned,Albania,4,4
+Baltic,Not sanctioned,Algeria,133,111
+Baltic,Not sanctioned,Angola,11,11
+Baltic,Not sanctioned,Argentina,29,26
+Baltic,Not sanctioned,Azerbaijan,1,1
+Baltic,Not sanctioned,BES,1,1
+Baltic,Not sanctioned,Bahamas,3,3
+Baltic,Not sanctioned,Bangladesh,13,13
+Baltic,Not sanctioned,Belgium,856,387
+Baltic,Not sanctioned,Benin,9,9
+Baltic,Not sanctioned,Brazil,874,494
+Baltic,Not sanctioned,Brunei,1,1
+Baltic,Not sanctioned,Bulgaria,4,4
+Baltic,Not sanctioned,Cabo Verde,32,25
+Baltic,Not sanctioned,Cameroon,2,2
+Baltic,Not sanctioned,Chile,4,4
+Baltic,Not sanctioned,China,328,227
+Baltic,Not sanctioned,Colombia,30,27
+Baltic,Not sanctioned,Costa Rica,20,18
+Baltic,Not sanctioned,Croatia,16,11
+Baltic,Not sanctioned,Cuba,3,3
+Baltic,Not sanctioned,Cyprus,3,3
+Baltic,Not sanctioned,Côte d'Ivoire,33,29
+Baltic,Not sanctioned,Denmark,3032,1583
+Baltic,Not sanctioned,Djibouti,13,12
+Baltic,Not sanctioned,Dominican Rep.,17,17
+Baltic,Not sanctioned,Ecuador,3,2
+Baltic,Not sanctioned,Egypt,426,245
+Baltic,Not sanctioned,Estonia,1078,459
+Baltic,Not sanctioned,Faeroe Is.,78,19
+Baltic,Not sanctioned,Finland,601,256
+Baltic,Not sanctioned,France,224,127
+Baltic,Not sanctioned,GIB,277,238
+Baltic,Not sanctioned,Gambia,1,1
+Baltic,Not sanctioned,Georgia,3,3
+Baltic,Not sanctioned,Germany,2454,445
+Baltic,Not sanctioned,Ghana,109,74
+Baltic,Not sanctioned,Greece,179,154
+Baltic,Not sanctioned,Guatemala,1,1
+Baltic,Not sanctioned,Guinea,11,9
+Baltic,Not sanctioned,Honduras,18,17
+Baltic,Not sanctioned,Iceland,4,3
+Baltic,Not sanctioned,India,1193,704
+Baltic,Not sanctioned,Indonesia,100,93
+Baltic,Not sanctioned,Iran,2,2
+Baltic,Not sanctioned,Ireland,26,21
+Baltic,Not sanctioned,Israel,40,37
+Baltic,Not sanctioned,Italy,130,101
+Baltic,Not sanctioned,Jamaica,7,7
+Baltic,Not sanctioned,Japan,2,2
+Baltic,Not sanctioned,Jordan,11,8
+Baltic,Not sanctioned,Kazakhstan,1,1
+Baltic,Not sanctioned,Kenya,5,5
+Baltic,Not sanctioned,Latvia,646,243
+Baltic,Not sanctioned,Lebanon,5,5
+Baltic,Not sanctioned,Liberia,5,5
+Baltic,Not sanctioned,Libya,59,52
+Baltic,Not sanctioned,Lithuania,663,175
+Baltic,Not sanctioned,Malaysia,259,219
+Baltic,Not sanctioned,Malta,626,499
+Baltic,Not sanctioned,Mauritania,7,7
+Baltic,Not sanctioned,Mauritius,56,52
+Baltic,Not sanctioned,Mexico,72,61
+Baltic,Not sanctioned,Montenegro,2,2
+Baltic,Not sanctioned,Morocco,461,317
+Baltic,Not sanctioned,Mozambique,35,33
+Baltic,Not sanctioned,Myanmar,1,1
+Baltic,Not sanctioned,Namibia,21,21
+Baltic,Not sanctioned,Netherlands,722,361
+Baltic,Not sanctioned,Nigeria,46,43
+Baltic,Not sanctioned,Norway,70,33
+Baltic,Not sanctioned,Oman,23,23
+Baltic,Not sanctioned,Pakistan,8,5
+Baltic,Not sanctioned,Panama,396,145
+Baltic,Not sanctioned,Peru,4,4
+Baltic,Not sanctioned,Philippines,1,1
+Baltic,Not sanctioned,Poland,1989,395
+Baltic,Not sanctioned,Portugal,14,14
+Baltic,Not sanctioned,Qatar,1,1
+Baltic,Not sanctioned,Romania,26,26
+Baltic,Not sanctioned,SJM,7,6
+Baltic,Not sanctioned,Saudi Arabia,152,124
+Baltic,Not sanctioned,Senegal,123,97
+Baltic,Not sanctioned,Sierra Leone,4,4
+Baltic,Not sanctioned,Singapore,459,365
+Baltic,Not sanctioned,Slovenia,18,17
+Baltic,Not sanctioned,Somalia,1,1
+Baltic,Not sanctioned,South Africa,104,79
+Baltic,Not sanctioned,South Korea,14,14
+Baltic,Not sanctioned,Spain,768,647
+Baltic,Not sanctioned,Sri Lanka,46,42
+Baltic,Not sanctioned,Sudan,16,16
+Baltic,Not sanctioned,Suriname,2,2
+Baltic,Not sanctioned,Sweden,565,442
+Baltic,Not sanctioned,Syria,6,6
+Baltic,Not sanctioned,Taiwan,15,8
+Baltic,Not sanctioned,Tanzania,18,18
+Baltic,Not sanctioned,Thailand,10,10
+Baltic,Not sanctioned,Togo,27,26
+Baltic,Not sanctioned,Tunisia,84,72
+Baltic,Not sanctioned,Turkey,1490,792
+Baltic,Not sanctioned,Turkmenistan,3,3
+Baltic,Not sanctioned,Ukraine,2,2
+Baltic,Not sanctioned,United Arab Emirates,118,107
+Baltic,Not sanctioned,United Kingdom,84,79
+Baltic,Not sanctioned,United States of America,193,125
+Baltic,Not sanctioned,Uruguay,49,38
+Baltic,Not sanctioned,Venezuela,15,12
+Baltic,Not sanctioned,Vietnam,30,30
+Baltic,Not sanctioned,Yemen,1,1
+Black Sea and Azov,Listed at the time,Algeria,9,8
+Black Sea and Azov,Listed at the time,Benin,1,1
+Black Sea and Azov,Listed at the time,Brazil,1,1
+Black Sea and Azov,Listed at the time,China,4,4
+Black Sea and Azov,Listed at the time,Congo,2,2
+Black Sea and Azov,Listed at the time,Cyprus,2,1
+Black Sea and Azov,Listed at the time,Djibouti,3,3
+Black Sea and Azov,Listed at the time,Egypt,81,26
+Black Sea and Azov,Listed at the time,Greece,2,2
+Black Sea and Azov,Listed at the time,Guinea,1,1
+Black Sea and Azov,Listed at the time,India,44,28
+Black Sea and Azov,Listed at the time,Indonesia,1,1
+Black Sea and Azov,Listed at the time,Iran,9,9
+Black Sea and Azov,Listed at the time,Israel,6,4
+Black Sea and Azov,Listed at the time,Italy,7,5
+Black Sea and Azov,Listed at the time,Japan,1,1
+Black Sea and Azov,Listed at the time,Lebanon,2,2
+Black Sea and Azov,Listed at the time,Malaysia,1,1
+Black Sea and Azov,Listed at the time,Malta,1,1
+Black Sea and Azov,Listed at the time,Morocco,1,1
+Black Sea and Azov,Listed at the time,Saudi Arabia,2,2
+Black Sea and Azov,Listed at the time,Sierra Leone,1,1
+Black Sea and Azov,Listed at the time,Syria,26,14
+Black Sea and Azov,Listed at the time,Tanzania,1,1
+Black Sea and Azov,Listed at the time,Togo,1,1
+Black Sea and Azov,Listed at the time,Tunisia,8,8
+Black Sea and Azov,Listed at the time,Turkey,373,148
+Black Sea and Azov,Listed at the time,Turkmenistan,1,1
+Black Sea and Azov,Listed at the time,Ukraine,4,4
+Black Sea and Azov,Listed at the time,United Arab Emirates,1,1
+Black Sea and Azov,Listed at the time,Venezuela,2,2
+Black Sea and Azov,Listed later,Algeria,3,3
+Black Sea and Azov,Listed later,Brazil,2,2
+Black Sea and Azov,Listed later,Bulgaria,142,26
+Black Sea and Azov,Listed later,China,17,16
+Black Sea and Azov,Listed later,Congo,1,1
+Black Sea and Azov,Listed later,Croatia,2,1
+Black Sea and Azov,Listed later,Cuba,1,1
+Black Sea and Azov,Listed later,Cyprus,1,1
+Black Sea and Azov,Listed later,Côte d'Ivoire,1,1
+Black Sea and Azov,Listed later,Denmark,2,2
+Black Sea and Azov,Listed later,Djibouti,4,3
+Black Sea and Azov,Listed later,Egypt,81,40
+Black Sea and Azov,Listed later,France,3,3
+Black Sea and Azov,Listed later,GIB,2,2
+Black Sea and Azov,Listed later,Georgia,212,37
+Black Sea and Azov,Listed later,Greece,52,33
+Black Sea and Azov,Listed later,India,96,70
+Black Sea and Azov,Listed later,Indonesia,2,2
+Black Sea and Azov,Listed later,Iran,4,4
+Black Sea and Azov,Listed later,Israel,11,10
+Black Sea and Azov,Listed later,Italy,30,23
+Black Sea and Azov,Listed later,Jordan,1,1
+Black Sea and Azov,Listed later,Lebanon,11,11
+Black Sea and Azov,Listed later,Libya,12,7
+Black Sea and Azov,Listed later,Lithuania,1,1
+Black Sea and Azov,Listed later,Malaysia,23,21
+Black Sea and Azov,Listed later,Malta,12,12
+Black Sea and Azov,Listed later,Morocco,5,5
+Black Sea and Azov,Listed later,Netherlands,3,3
+Black Sea and Azov,Listed later,Oman,3,3
+Black Sea and Azov,Listed later,Pakistan,1,1
+Black Sea and Azov,Listed later,Romania,45,21
+Black Sea and Azov,Listed later,Saudi Arabia,21,16
+Black Sea and Azov,Listed later,Senegal,4,3
+Black Sea and Azov,Listed later,Singapore,9,8
+Black Sea and Azov,Listed later,Slovenia,2,1
+Black Sea and Azov,Listed later,South Korea,1,1
+Black Sea and Azov,Listed later,Spain,8,8
+Black Sea and Azov,Listed later,Sudan,6,3
+Black Sea and Azov,Listed later,Syria,11,6
+Black Sea and Azov,Listed later,Togo,4,4
+Black Sea and Azov,Listed later,Tunisia,23,16
+Black Sea and Azov,Listed later,Turkey,2332,434
+Black Sea and Azov,Listed later,Ukraine,4,4
+Black Sea and Azov,Listed later,United Arab Emirates,21,20
+Black Sea and Azov,Listed later,United Kingdom,2,2
+Black Sea and Azov,Not sanctioned,Albania,118,82
+Black Sea and Azov,Not sanctioned,Algeria,271,178
+Black Sea and Azov,Not sanctioned,Angola,5,5
+Black Sea and Azov,Not sanctioned,Argentina,3,3
+Black Sea and Azov,Not sanctioned,Australia,1,1
+Black Sea and Azov,Not sanctioned,Azerbaijan,2,2
+Black Sea and Azov,Not sanctioned,BES,1,1
+Black Sea and Azov,Not sanctioned,Bahamas,3,3
+Black Sea and Azov,Not sanctioned,Bahrain,4,3
+Black Sea and Azov,Not sanctioned,Bangladesh,146,117
+Black Sea and Azov,Not sanctioned,Belgium,23,22
+Black Sea and Azov,Not sanctioned,Benin,1,1
+Black Sea and Azov,Not sanctioned,Brazil,64,61
+Black Sea and Azov,Not sanctioned,Brunei,6,6
+Black Sea and Azov,Not sanctioned,Bulgaria,844,278
+Black Sea and Azov,Not sanctioned,Cabo Verde,1,1
+Black Sea and Azov,Not sanctioned,Cameroon,3,3
+Black Sea and Azov,Not sanctioned,Canada,1,1
+Black Sea and Azov,Not sanctioned,China,187,121
+Black Sea and Azov,Not sanctioned,Colombia,4,4
+Black Sea and Azov,Not sanctioned,Congo,2,2
+Black Sea and Azov,Not sanctioned,Croatia,42,33
+Black Sea and Azov,Not sanctioned,Cuba,4,4
+Black Sea and Azov,Not sanctioned,Cyprus,97,69
+Black Sea and Azov,Not sanctioned,Côte d'Ivoire,9,9
+Black Sea and Azov,Not sanctioned,Dem. Rep. Congo,1,1
+Black Sea and Azov,Not sanctioned,Denmark,6,6
+Black Sea and Azov,Not sanctioned,Djibouti,92,81
+Black Sea and Azov,Not sanctioned,Dominican Rep.,3,3
+Black Sea and Azov,Not sanctioned,Egypt,1770,759
+Black Sea and Azov,Not sanctioned,Eritrea,4,4
+Black Sea and Azov,Not sanctioned,France,82,60
+Black Sea and Azov,Not sanctioned,GIB,83,80
+Black Sea and Azov,Not sanctioned,Gambia,1,1
+Black Sea and Azov,Not sanctioned,Georgia,400,191
+Black Sea and Azov,Not sanctioned,Germany,4,4
+Black Sea and Azov,Not sanctioned,Ghana,8,8
+Black Sea and Azov,Not sanctioned,Greece,972,605
+Black Sea and Azov,Not sanctioned,Guinea,3,3
+Black Sea and Azov,Not sanctioned,Haiti,1,1
+Black Sea and Azov,Not sanctioned,Honduras,1,1
+Black Sea and Azov,Not sanctioned,India,373,295
+Black Sea and Azov,Not sanctioned,Indonesia,78,73
+Black Sea and Azov,Not sanctioned,Iran,60,57
+Black Sea and Azov,Not sanctioned,Iraq,13,13
+Black Sea and Azov,Not sanctioned,Israel,847,321
+Black Sea and Azov,Not sanctioned,Italy,783,443
+Black Sea and Azov,Not sanctioned,Japan,1,1
+Black Sea and Azov,Not sanctioned,Jordan,28,28
+Black Sea and Azov,Not sanctioned,Kazakhstan,9,9
+Black Sea and Azov,Not sanctioned,Kenya,100,91
+Black Sea and Azov,Not sanctioned,Kuwait,3,3
+Black Sea and Azov,Not sanctioned,Lebanon,216,143
+Black Sea and Azov,Not sanctioned,Libya,308,164
+Black Sea and Azov,Not sanctioned,Lithuania,2,2
+Black Sea and Azov,Not sanctioned,Malaysia,64,59
+Black Sea and Azov,Not sanctioned,Malta,132,125
+Black Sea and Azov,Not sanctioned,Mauritius,1,1
+Black Sea and Azov,Not sanctioned,Mexico,32,29
+Black Sea and Azov,Not sanctioned,Montenegro,10,10
+Black Sea and Azov,Not sanctioned,Morocco,99,85
+Black Sea and Azov,Not sanctioned,Mozambique,23,22
+Black Sea and Azov,Not sanctioned,Namibia,2,2
+Black Sea and Azov,Not sanctioned,Netherlands,81,63
+Black Sea and Azov,Not sanctioned,Nigeria,22,19
+Black Sea and Azov,Not sanctioned,Oman,49,44
+Black Sea and Azov,Not sanctioned,Pakistan,64,53
+Black Sea and Azov,Not sanctioned,Panama,4,4
+Black Sea and Azov,Not sanctioned,Peru,1,1
+Black Sea and Azov,Not sanctioned,Philippines,2,2
+Black Sea and Azov,Not sanctioned,Poland,2,2
+Black Sea and Azov,Not sanctioned,Portugal,4,4
+Black Sea and Azov,Not sanctioned,Qatar,1,1
+Black Sea and Azov,Not sanctioned,Romania,1184,483
+Black Sea and Azov,Not sanctioned,Saudi Arabia,269,199
+Black Sea and Azov,Not sanctioned,Senegal,37,34
+Black Sea and Azov,Not sanctioned,Seychelles,1,1
+Black Sea and Azov,Not sanctioned,Singapore,182,172
+Black Sea and Azov,Not sanctioned,Slovenia,29,25
+Black Sea and Azov,Not sanctioned,Somalia,11,11
+Black Sea and Azov,Not sanctioned,South Africa,14,14
+Black Sea and Azov,Not sanctioned,South Korea,54,50
+Black Sea and Azov,Not sanctioned,Spain,179,150
+Black Sea and Azov,Not sanctioned,Sri Lanka,36,33
+Black Sea and Azov,Not sanctioned,Sudan,70,58
+Black Sea and Azov,Not sanctioned,Syria,56,44
+Black Sea and Azov,Not sanctioned,Taiwan,10,10
+Black Sea and Azov,Not sanctioned,Tanzania,47,44
+Black Sea and Azov,Not sanctioned,Thailand,17,17
+Black Sea and Azov,Not sanctioned,Togo,10,9
+Black Sea and Azov,Not sanctioned,Trinidad and Tobago,1,1
+Black Sea and Azov,Not sanctioned,Tunisia,192,142
+Black Sea and Azov,Not sanctioned,Turkey,25962,2853
+Black Sea and Azov,Not sanctioned,Turkmenistan,11,11
+Black Sea and Azov,Not sanctioned,Ukraine,229,165
+Black Sea and Azov,Not sanctioned,United Arab Emirates,207,157
+Black Sea and Azov,Not sanctioned,United Kingdom,11,11
+Black Sea and Azov,Not sanctioned,United States of America,15,14
+Black Sea and Azov,Not sanctioned,Venezuela,4,4
+Black Sea and Azov,Not sanctioned,Vietnam,24,20
+Black Sea and Azov,Not sanctioned,Yemen,54,41
+Caspian,Listed at the time,Azerbaijan,18,14
+Caspian,Listed at the time,Iran,411,51
+Caspian,Listed at the time,Kazakhstan,11,6
+Caspian,Listed at the time,Turkey,1,1
+Caspian,Listed at the time,Turkmenistan,14,10
+Caspian,Listed at the time,Ukraine,1,1
+Caspian,Listed later,Azerbaijan,22,12
+Caspian,Listed later,Iran,217,18
+Caspian,Listed later,Kazakhstan,4,4
+Caspian,Listed later,Tunisia,1,1
+Caspian,Listed later,Turkmenistan,29,11
+Caspian,Not sanctioned,Azerbaijan,255,106
+Caspian,Not sanctioned,China,1,1
+Caspian,Not sanctioned,Iran,1935,199
+Caspian,Not sanctioned,Kazakhstan,168,111
+Caspian,Not sanctioned,Saudi Arabia,1,1
+Caspian,Not sanctioned,Turkey,5,5
+Caspian,Not sanctioned,Turkmenistan,323,127
+Caspian,Not sanctioned,United States of America,1,1
+Other,Listed at the time,Egypt,1,1
+Other,Listed at the time,Iran,50,28
+Other,Listed later,Azerbaijan,1,1
+Other,Listed later,Turkey,2,2
+Other,Not sanctioned,Algeria,1,1
+Other,Not sanctioned,Azerbaijan,11,9
+Other,Not sanctioned,Egypt,10,10
+Other,Not sanctioned,France,1,1
+Other,Not sanctioned,Georgia,1,1
+Other,Not sanctioned,Iran,88,65
+Other,Not sanctioned,Israel,1,1
+Other,Not sanctioned,Kazakhstan,9,8
+Other,Not sanctioned,Malta,2,2
+Other,Not sanctioned,Morocco,1,1
+Other,Not sanctioned,Netherlands,1,1
+Other,Not sanctioned,Norway,3,3
+Other,Not sanctioned,Spain,2,2
+Other,Not sanctioned,Turkey,13,12
+Other,Not sanctioned,Turkmenistan,26,24
+Other,Not sanctioned,Ukraine,1,1
+Pacific,Listed at the time,Cameroon,1,1
+Pacific,Listed at the time,China,593,162
+Pacific,Listed at the time,India,61,49
+Pacific,Listed at the time,Indonesia,3,3
+Pacific,Listed at the time,Iran,1,1
+Pacific,Listed at the time,Japan,2,1
+Pacific,Listed at the time,Malaysia,10,10
+Pacific,Listed at the time,Nigeria,1,1
+Pacific,Listed at the time,Saudi Arabia,4,4
+Pacific,Listed at the time,South Korea,105,59
+Pacific,Listed at the time,Taiwan,2,2
+Pacific,Listed at the time,Turkey,1,1
+Pacific,Listed at the time,United Arab Emirates,1,1
+Pacific,Listed later,China,1638,221
+Pacific,Listed later,India,47,43
+Pacific,Listed later,Indonesia,14,7
+Pacific,Listed later,Japan,7,6
+Pacific,Listed later,Malaysia,84,59
+Pacific,Listed later,Oman,1,1
+Pacific,Listed later,Panama,5,4
+Pacific,Listed later,Saudi Arabia,2,2
+Pacific,Listed later,Singapore,1,1
+Pacific,Listed later,South Korea,419,95
+Pacific,Listed later,Sri Lanka,1,1
+Pacific,Listed later,Taiwan,35,11
+Pacific,Listed later,United Arab Emirates,10,8
+Pacific,Not sanctioned,Australia,1,1
+Pacific,Not sanctioned,Bahrain,1,1
+Pacific,Not sanctioned,Bangladesh,7,7
+Pacific,Not sanctioned,Belgium,1,1
+Pacific,Not sanctioned,Brazil,1,1
+Pacific,Not sanctioned,Bulgaria,1,1
+Pacific,Not sanctioned,Canada,1,1
+Pacific,Not sanctioned,China,13689,1861
+Pacific,Not sanctioned,Croatia,1,1
+Pacific,Not sanctioned,Egypt,2,2
+Pacific,Not sanctioned,France,3,3
+Pacific,Not sanctioned,India,118,106
+Pacific,Not sanctioned,Indonesia,213,179
+Pacific,Not sanctioned,Japan,5539,557
+Pacific,Not sanctioned,Malaysia,713,492
+Pacific,Not sanctioned,Mozambique,1,1
+Pacific,Not sanctioned,Myanmar,2,2
+Pacific,Not sanctioned,Netherlands,1,1
+Pacific,Not sanctioned,New Zealand,1,1
+Pacific,Not sanctioned,Nicaragua,1,1
+Pacific,Not sanctioned,North Korea,7,5
+Pacific,Not sanctioned,Oman,2,2
+Pacific,Not sanctioned,Panama,2,2
+Pacific,Not sanctioned,Philippines,31,27
+Pacific,Not sanctioned,Saudi Arabia,1,1
+Pacific,Not sanctioned,Singapore,2,2
+Pacific,Not sanctioned,South Africa,1,1
+Pacific,Not sanctioned,South Korea,12346,1778
+Pacific,Not sanctioned,Sri Lanka,5,5
+Pacific,Not sanctioned,Taiwan,758,374
+Pacific,Not sanctioned,Thailand,32,30
+Pacific,Not sanctioned,Turkey,3,3
+Pacific,Not sanctioned,United Arab Emirates,7,7
+Pacific,Not sanctioned,United States of America,4,4
+Pacific,Not sanctioned,Vietnam,264,174
